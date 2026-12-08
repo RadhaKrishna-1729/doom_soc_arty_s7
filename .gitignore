@@ -1,0 +1,20 @@
+# Vivado generated output
+vivado/**/*.cache/
+vivado/**/*.hw/
+vivado/**/*.sim/
+vivado/**/*.gen/
+vivado/**/*.ip_user_files/
+vivado/**/*.runs/*
+# ...but keep the final bitstream
+!vivado/arty_final/arty_final.runs/impl_1/
+vivado/arty_final/arty_final.runs/impl_1/*
+!vivado/arty_final/arty_final.runs/impl_1/fpga_top.bit
+.Xil/
+*.jou
+*.log
+*.str
+*.backup.*
+
+# Software build intermediates
+obj/
+*.o
